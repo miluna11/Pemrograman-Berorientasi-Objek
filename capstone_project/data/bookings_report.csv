@@ -1,0 +1,2 @@
+booking_id,status,customer_name,driver_name,vehicle_id,license_plate,vehicle_type,days,total_rental_fee,deposit_balance,distance_traveled_km,damage_penalty,refunded_deposit,created_at
+BK-0001,COMPLETED,Andi Pratama Waworuntu,Budi Santoso Lumintang,EV-001,DB 1805 EV,electric,3,3420000.0,0.0,185.0,0.0,1200000.0,2026-12-12T22:43:49
