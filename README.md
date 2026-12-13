@@ -10,6 +10,7 @@ Repositori tugas dan **Capstone Project** Mata Kuliah **Pemrograman Berorientasi
 | 2 | **Rey Jeheskiel Tumurang** | `250211060071` |
 | 3 | **Gamaliel Calvyn Hizkia Kaligis** | `250211060111` |
 | 4 | **Junior Palilingan Jacobis** | `250211060129` |
+| 5 | **Jeremy Ryan Edgard Pakasi** | `250211060098` |
 
 ## Isi Repositori
 
