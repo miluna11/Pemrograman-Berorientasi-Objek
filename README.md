@@ -30,3 +30,4 @@ python main.py
 # Mode demonstrasi otomatis 7 pilar PBO & simulasi eksepsi
 python main.py --demo
 ```
+selamat menjalankan 
